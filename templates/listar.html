@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lista de Alunos</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+    <h1>Alunos Cadastrados</h1>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Nome</th>
+            <th>Matrícula</th>
+            <th>Curso</th>
+            <th>Email</th>
+            <th>Nota</th>
+            <th>Faltas</th>
+            <th>Ações</th>
+        </tr>
+
+        {% for aluno in alunos %}
+        <tr>
+            <td>{{ aluno.nome }}</td>
+            <td>{{ aluno.matricula }}</td>
+            <td>{{ aluno.curso }}</td>
+            <td>{{ aluno.email }}</td>
+            <td>{{ aluno.nota }}</td>
+            <td>{{ aluno.faltas }}</td>
+
+            <td>
+                <a href="/editar/{{ aluno.id }}">Editar</a> |
+                <a href="/excluir/{{ aluno.id }}" onclick="return confirm('Tem certeza que deseja excluir?')">Excluir</a>
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    <br>
+    <a href="/">Cadastrar novo aluno</a>
+</body>
+</html>

@@ -1,0 +1,104 @@
+/* 🔹 Estilo geral */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f2f5f9;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+/* 🔹 Título */
+h1 {
+    text-align: center;
+    color: #2a4d69;
+    margin-bottom: 25px;
+}
+
+/* 🔹 Formulário */
+form {
+    max-width: 400px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+input {
+    width: 100%;
+    margin-bottom: 12px;
+    padding: 10px;
+    border: 1px solid #d0d7de;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #1e90ff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(30, 144, 255, 0.4);
+}
+
+/* 🔹 Botões */
+button, a.botao {
+    display: inline-block;
+    background-color: #1e90ff;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 8px;
+    border: none;
+    text-decoration: none;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover, a.botao:hover {
+    background-color: #187bcd;
+}
+
+/* 🔹 Tabelas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+th {
+    background: #1e90ff;
+    color: white;
+    padding: 12px;
+    font-size: 16px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #e7e7e7;
+}
+
+tr:hover {
+    background: #f0f8ff;
+}
+
+/* 🔹 Links de ação (editar/excluir) */
+a {
+    color: #1e90ff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* 🔹 Centralização dos textos pequenos */
+.center {
+    text-align: center;
+    display: block;
+    margin-top: 15px;
+}
